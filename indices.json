@@ -1,6 +1,6 @@
 {
  "asOf": "11 Dec 2026",
- "updated": "12 Dec 2026 09:14 IST",
+ "updated": "12 Dec 2026 12:10 IST",
  "indices": [
   {
    "name": "NIFTY 50",
@@ -11,9 +11,9 @@
   },
   {
    "name": "SENSEX",
-   "value": 84623.56,
-   "change": 783.79,
-   "pct": 0.93,
+   "value": 84605.19,
+   "change": 765.42,
+   "pct": 0.91,
    "date": "11 Dec 2026"
   },
   {
@@ -26,7 +26,7 @@
   {
    "name": "NIFTY MIDCAP 100",
    "value": 62360.75,
-   "change": 78.5,
+   "change": 78.55,
    "pct": 0.13,
    "date": "11 Dec 2026"
   },
