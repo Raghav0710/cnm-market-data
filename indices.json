@@ -1,33 +1,33 @@
 {
  "asOf": "16 Dec 2026",
- "updated": "16 Dec 2026 10:21 IST",
+ "updated": "16 Dec 2026 12:13 IST",
  "indices": [
   {
    "name": "NIFTY 50",
-   "value": 25784.75,
-   "change": -146.75,
-   "pct": -0.57,
-   "date": "16 Dec 2026"
-  },
-  {
-   "name": "SENSEX",
-   "value": 83917.22,
-   "change": -685.33,
+   "value": 25721.0,
+   "change": -210.5,
    "pct": -0.81,
    "date": "16 Dec 2026"
   },
   {
+   "name": "SENSEX",
+   "value": 83882.0,
+   "change": -720.55,
+   "pct": -0.85,
+   "date": "16 Dec 2026"
+  },
+  {
    "name": "BANK NIFTY",
-   "value": 63455.3,
-   "change": -936.35,
-   "pct": -1.45,
+   "value": 63268.0,
+   "change": -1123.65,
+   "pct": -1.75,
    "date": "16 Dec 2026"
   },
   {
    "name": "NIFTY MIDCAP 100",
-   "value": 62051.75,
-   "change": -301.45,
-   "pct": -0.48,
+   "value": 61851.2,
+   "change": -502.0,
+   "pct": -0.81,
    "date": "16 Dec 2026"
   },
   {
