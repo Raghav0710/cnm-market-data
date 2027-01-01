@@ -1,34 +1,34 @@
 {
- "asOf": "31 Dec 2026",
- "updated": "01 Jan 2027 02:08 IST",
+ "asOf": "01 Jan 2027",
+ "updated": "02 Jan 2027 00:02 IST",
  "indices": [
   {
    "name": "NIFTY 50",
-   "value": 25309.9,
-   "change": 231.25,
-   "pct": 0.92,
-   "date": "31 Dec 2026"
+   "value": 25275.5,
+   "change": -34.4,
+   "pct": -0.14,
+   "date": "01 Jan 2027"
   },
   {
    "name": "SENSEX",
-   "value": 82115.24,
-   "change": 568.82,
-   "pct": 0.7,
-   "date": "31 Dec 2026"
+   "value": 82228.83,
+   "change": -20.36,
+   "pct": -0.02,
+   "date": "01 Jan 2027"
   },
   {
    "name": "BANK NIFTY",
-   "value": 62959.55,
-   "change": 306.1,
-   "pct": 0.49,
-   "date": "31 Dec 2026"
+   "value": 62838.0,
+   "change": -121.55,
+   "pct": -0.19,
+   "date": "01 Jan 2027"
   },
   {
    "name": "NIFTY MIDCAP 100",
-   "value": 60870.75,
-   "change": 453.8,
-   "pct": 0.75,
-   "date": "31 Dec 2026"
+   "value": 60795.45,
+   "change": -75.3,
+   "pct": -0.12,
+   "date": "01 Jan 2027"
   },
   {
    "name": "GIFT NIFTY",
